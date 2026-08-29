@@ -1,0 +1,16 @@
+﻿Parameter,Value,Removal_Efficiency_%
+Initial_AMX_Concentration_ppm,20,72.15
+Initial_AMX_Concentration_ppm,30,78.43
+Initial_AMX_Concentration_ppm,40,82.76
+Initial_AMX_Concentration_ppm,50,87.92
+Initial_AMX_Concentration_ppm,60,85.34
+Adsorbent_Dose_g,0.3,72.45
+Adsorbent_Dose_g,0.4,78.92
+Adsorbent_Dose_g,0.5,84.56
+Adsorbent_Dose_g,0.6,89.99
+Adsorbent_Dose_g,0.7,86.78
+Contact_Time_min,10,72.34
+Contact_Time_min,20,80.67
+Contact_Time_min,30,87.92
+Contact_Time_min,40,87.15
+Contact_Time_min,50,85.89
